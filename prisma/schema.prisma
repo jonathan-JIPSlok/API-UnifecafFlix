@@ -1,0 +1,15 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model tbl_filmesunifecafflix {
+  id         Int      @id @default(autoincrement())
+  nome       String   @db.VarChar(100)
+  sipnose    String   @db.Text
+  diretor    String   @db.VarChar(100)
+  lancamento DateTime @db.Date
+}
